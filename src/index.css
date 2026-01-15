@@ -1,0 +1,48 @@
+.navbar {
+  background: #333;
+  padding: 12px;
+}
+
+.nav-link {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+form {
+  max-width: 400px;
+}
+
+input,
+select,
+button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 8px;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.success {
+  color: green;
+  margin-top: 10px;
+}
+
+input,
+select {
+  border: 1px solid #ccc;
+}
+
+input:focus,
+select:focus {
+  border-color: #007bff;
+  outline: none;
+}
